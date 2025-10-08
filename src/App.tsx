@@ -1,33 +1,19 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+ 
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+     
+      <h1>Coach IA app</h1>
+      <div className="description">
+        <h2>Welcome to the Coach IA app!</h2>
+        <p>This app is designed to help you improve your skills with the assistance of artificial intelligence.</p>
+        <p>Get started by exploring the features and tools available to you.</p>
+        <p>Whether you're looking to enhance your knowledge or practice new techniques, Coach IA is here to support you on your journey.</p>
+        <p>Enjoy your experience and make the most out of the resources provided!</p>
+        </div>
     </>
   )
 }
